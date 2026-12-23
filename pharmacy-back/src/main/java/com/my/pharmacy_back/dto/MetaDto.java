@@ -1,4 +1,4 @@
-package com.my.pharmacy_.back.dto;
+package com.my.pharmacy_back.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Getter;

@@ -1,4 +1,4 @@
-package com.my.pharmacy_.back;
+package com.my.pharmacy_back;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

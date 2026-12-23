@@ -1,4 +1,4 @@
-package com.my.pharmacy_.back.dto;
+package com.my.pharmacy_back.dto;
 
 import lombok.Getter;
 import lombok.Setter;

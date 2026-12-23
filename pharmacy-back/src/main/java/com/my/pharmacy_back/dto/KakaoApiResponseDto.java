@@ -1,4 +1,4 @@
-package com.my.pharmacy_.back.dto;
+package com.my.pharmacy_back.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Getter;
@@ -12,7 +12,7 @@ import java.util.List;
 @ToString
 public class KakaoApiResponseDto {
     @JsonProperty("documents")
-    private List<DocumetDto> documetDtoList;
+    private List<DocumentDto> documentList;
     @JsonProperty("meta")
     private MetaDto metaDto;
 }

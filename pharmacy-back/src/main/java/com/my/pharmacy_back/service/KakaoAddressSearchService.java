@@ -1,6 +1,6 @@
-package com.my.pharmacy_.back.service;
+package com.my.pharmacy_back.service;
 
-import com.my.pharmacy_.back.dto.KakaoApiResponseDto;
+import com.my.pharmacy_back.dto.KakaoApiResponseDto;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
@@ -14,7 +14,7 @@ import org.springframework.web.client.RestClient;
 @RequiredArgsConstructor
 public class KakaoAddressSearchService {
     private final RestClient restClient;
-    // 카카오 RestApiKey 환경 변수에서 가져오기
+    // 카카오 RestApiKey 환경변수에서 가져오기
     @Value("${kakao.rest.api.key}")
     private String kakaoRestApiKey;
     // 위경도 찾기 url
@@ -31,9 +31,8 @@ public class KakaoAddressSearchService {
                 .uri(url, address)
                 .header(HttpHeaders.AUTHORIZATION, "KakaoAK " + kakaoRestApiKey)
                 .retrieve()
-                .body(KakaoApiResponseDto.class); // JSON -> DTO 변환
-        log.info("주소 검색 결과 : {}" , response);
+                .body(KakaoApiResponseDto.class);   // JSON -> DTO 변환
+        log.info("주소 검색 결과 : {}", response);
         return response;
     }
-
 }
